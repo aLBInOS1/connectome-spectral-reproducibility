@@ -1,0 +1,351 @@
+{
+  "budget": [
+    10000,
+    25000,
+    50000
+  ],
+  "total_weight": 76942685,
+  "n_neuropils": 34,
+  "n_random": 128,
+  "random_seed": 410832,
+  "matched_region": "LA_L",
+  "matched_weight": 638170,
+  "minimum_neuropil_weight": 500000,
+  "lambda2": 0.03797314981667452,
+  "lambda3": 0.04554778221134099,
+  "reference_residual": 2.2868777125401064e-09,
+  "regional_max": [
+    {
+      "kind": "neuropil",
+      "support_id": "LA_L",
+      "support_weight": 638170,
+      "budget": 10000,
+      "attenuation": 0.015669805851105504,
+      "fiedler_energy": 0.03797057128205951,
+      "lower": 0.01566874180619502,
+      "upper": 0.015669805851105504,
+      "projected_gap": 0.007455898970511757,
+      "direct_loss": 0.015668756135841067,
+      "lambda2": 0.037378157792487286,
+      "eigenpair_residual": 2.730074649326077e-09,
+      "seconds": 10.016780399950221
+    },
+    {
+      "kind": "neuropil",
+      "support_id": "LA_L",
+      "support_weight": 638170,
+      "budget": 25000,
+      "attenuation": 0.039174514627763765,
+      "fiedler_energy": 0.03797057128205951,
+      "lower": 0.039171854515487554,
+      "upper": 0.039174514627763765,
+      "projected_gap": 0.007277798834279682,
+      "direct_loss": 0.03917194427666659,
+      "lambda2": 0.03648566770804623,
+      "eigenpair_residual": 3.6013879761244167e-09,
+      "seconds": 10.584005799959414
+    },
+    {
+      "kind": "neuropil",
+      "support_id": "LA_L",
+      "support_weight": 638170,
+      "budget": 50000,
+      "attenuation": 0.07834902925552753,
+      "fiedler_energy": 0.03797057128205951,
+      "lower": 0.07834370903097511,
+      "upper": 0.07834902925552753,
+      "projected_gap": 0.006980965273892886,
+      "direct_loss": 0.07834406943863859,
+      "lambda2": 0.03499817873063314,
+      "eigenpair_residual": 2.747884886155457e-09,
+      "seconds": 11.698142600012943
+    }
+  ],
+  "random_quantiles": {
+    "10000": {
+      "minimum": [
+        2.2686426628992688e-06,
+        1.4523607401520614e-05
+      ],
+      "q05": [
+        3.2580462011085407e-06,
+        2.0127927154848503e-05
+      ],
+      "median": [
+        1.2662546676727441e-05,
+        7.12210475189186e-05
+      ],
+      "q95": [
+        0.000769460429120015,
+        0.0042509921585942995
+      ],
+      "maximum": [
+        0.008058362460536638,
+        0.015669805851105504
+      ]
+    },
+    "25000": {
+      "minimum": [
+        5.671606657248173e-06,
+        9.642437736177509e-05
+      ],
+      "q05": [
+        8.145115502771353e-06,
+        0.00013247805741953283
+      ],
+      "median": [
+        3.16563666918186e-05,
+        0.00046012685634754284
+      ],
+      "q95": [
+        0.0019236510728000377,
+        0.027424502011916173
+      ],
+      "maximum": [
+        0.020145906151341597,
+        0.039174514627763765
+      ]
+    },
+    "50000": {
+      "minimum": [
+        1.1343213314496346e-05,
+        0.0005360056369821072
+      ],
+      "q05": [
+        1.6290231005542706e-05,
+        0.0007314741341279272
+      ],
+      "median": [
+        6.33127333836372e-05,
+        0.002549180517477382
+      ],
+      "q95": [
+        0.0038473021456000753,
+        0.07834902925552753
+      ],
+      "maximum": [
+        0.040291812302683194,
+        0.07834902925552753
+      ]
+    }
+  },
+  "direct": [
+    {
+      "kind": "neuropil",
+      "support_id": "LA_L",
+      "support_weight": 638170,
+      "budget": 10000,
+      "attenuation": 0.015669805851105504,
+      "fiedler_energy": 0.03797057128205951,
+      "lower": 0.01566874180619502,
+      "upper": 0.015669805851105504,
+      "projected_gap": 0.007455898970511757,
+      "direct_loss": 0.015668756135841067,
+      "lambda2": 0.037378157792487286,
+      "eigenpair_residual": 2.730074649326077e-09,
+      "seconds": 10.016780399950221
+    },
+    {
+      "kind": "neuropil",
+      "support_id": "LA_L",
+      "support_weight": 638170,
+      "budget": 25000,
+      "attenuation": 0.039174514627763765,
+      "fiedler_energy": 0.03797057128205951,
+      "lower": 0.039171854515487554,
+      "upper": 0.039174514627763765,
+      "projected_gap": 0.007277798834279682,
+      "direct_loss": 0.03917194427666659,
+      "lambda2": 0.03648566770804623,
+      "eigenpair_residual": 3.6013879761244167e-09,
+      "seconds": 10.584005799959414
+    },
+    {
+      "kind": "neuropil",
+      "support_id": "LA_L",
+      "support_weight": 638170,
+      "budget": 50000,
+      "attenuation": 0.07834902925552753,
+      "fiedler_energy": 0.03797057128205951,
+      "lower": 0.07834370903097511,
+      "upper": 0.07834902925552753,
+      "projected_gap": 0.006980965273892886,
+      "direct_loss": 0.07834406943863859,
+      "lambda2": 0.03499817873063314,
+      "eigenpair_residual": 2.747884886155457e-09,
+      "seconds": 11.698142600012943
+    },
+    {
+      "kind": "neuropil",
+      "support_id": "LA_R",
+      "support_weight": 950450,
+      "budget": 10000,
+      "attenuation": 0.01052133200063128,
+      "fiedler_energy": 2.3703299239991973e-10,
+      "lower": 6.56754264574481e-11,
+      "upper": 2.967077781640498e-08,
+      "projected_gap": 0.0070954090586224025,
+      "direct_loss": 6.631750704144679e-11,
+      "lambda2": 0.03797314981415623,
+      "eigenpair_residual": 3.2106247839050287e-09,
+      "seconds": 2.4252539000008255
+    },
+    {
+      "kind": "neuropil",
+      "support_id": "LA_R",
+      "support_weight": 950450,
+      "budget": 25000,
+      "attenuation": 0.0263033300015782,
+      "fiedler_energy": 2.3703299239991973e-10,
+      "lower": 1.6418856614362026e-10,
+      "upper": 2.0605606199853068e-07,
+      "projected_gap": 0.006376574054556307,
+      "direct_loss": 1.6809409419948906e-10,
+      "lambda2": 0.03797314981029146,
+      "eigenpair_residual": 1.7417538988564262e-09,
+      "seconds": 3.0173408000264317
+    },
+    {
+      "kind": "neuropil",
+      "support_id": "LA_R",
+      "support_weight": 950450,
+      "budget": 50000,
+      "attenuation": 0.0526066600031564,
+      "fiedler_energy": 2.3703299239991973e-10,
+      "lower": 3.283771322872405e-10,
+      "upper": 1.0144317212962783e-06,
+      "projected_gap": 0.00517851571444615,
+      "direct_loss": 3.448391572291598e-10,
+      "lambda2": 0.03797314980357989,
+      "eigenpair_residual": 3.4620087095375663e-09,
+      "seconds": 2.994287100038491
+    },
+    {
+      "kind": "neuropil",
+      "support_id": "LOP_R",
+      "support_weight": 2585428,
+      "budget": 10000,
+      "attenuation": 0.003867831554388674,
+      "fiedler_energy": 1.0188776421170901e-09,
+      "lower": 1.0377983162490073e-10,
+      "upper": 2.4326268037696646e-07,
+      "projected_gap": 0.007398461249337872,
+      "direct_loss": 1.0382750215143233e-10,
+      "lambda2": 0.03797314981273186,
+      "eigenpair_residual": 3.935839932578263e-09,
+      "seconds": 2.434438699972816
+    },
+    {
+      "kind": "neuropil",
+      "support_id": "LOP_R",
+      "support_weight": 2585428,
+      "budget": 25000,
+      "attenuation": 0.009669578885971685,
+      "fiedler_energy": 1.0188776421170901e-09,
+      "lower": 2.5944957906225187e-10,
+      "upper": 1.5762978534181615e-06,
+      "projected_gap": 0.007134204531344973,
+      "direct_loss": 2.6060664737315165e-10,
+      "lambda2": 0.03797314980677846,
+      "eigenpair_residual": 1.1614249795087233e-09,
+      "seconds": 3.649392900057137
+    },
+    {
+      "kind": "neuropil",
+      "support_id": "LOP_R",
+      "support_weight": 2585428,
+      "budget": 50000,
+      "attenuation": 0.01933915777194337,
+      "fiedler_energy": 1.0188776421170901e-09,
+      "lower": 5.188991581245037e-10,
+      "upper": 6.719468500768722e-06,
+      "projected_gap": 0.006693776668023468,
+      "direct_loss": 5.236496791738432e-10,
+      "lambda2": 0.03797314979678989,
+      "eigenpair_residual": 2.302335925406699e-09,
+      "seconds": 3.6848592000314966
+    },
+    {
+      "kind": "scattered",
+      "support_id": "410860",
+      "support_weight": 638170,
+      "budget": 50000,
+      "attenuation": 0.07834902925552753,
+      "fiedler_energy": 5.49767550008896e-06,
+      "lower": 1.1343213314496346e-05,
+      "upper": 0.0005360056369821072,
+      "projected_gap": 0.0040064386112043104,
+      "direct_loss": 1.1407356182657757e-05,
+      "lambda2": 0.03797271664342918,
+      "eigenpair_residual": 3.3686897362553674e-09,
+      "seconds": 10.046515100053512
+    },
+    {
+      "kind": "scattered",
+      "support_id": "410875",
+      "support_weight": 638170,
+      "budget": 50000,
+      "attenuation": 0.07834902925552753,
+      "fiedler_energy": 0.0018557516436193816,
+      "lower": 0.0038289249250817417,
+      "upper": 0.07834902925552753,
+      "projected_gap": 0.004151404213482639,
+      "direct_loss": 0.0039057564680445855,
+      "lambda2": 0.037824835941166014,
+      "eigenpair_residual": 2.8937772188596434e-09,
+      "seconds": 11.846866800100543
+    },
+    {
+      "kind": "scattered",
+      "support_id": "410895",
+      "support_weight": 638170,
+      "budget": 50000,
+      "attenuation": 0.07834902925552753,
+      "fiedler_energy": 2.7053012927047657e-05,
+      "lower": 5.581778997803038e-05,
+      "upper": 0.002567249265604003,
+      "projected_gap": 0.004008127450966986,
+      "direct_loss": 5.620864512967394e-05,
+      "lambda2": 0.037971015397372014,
+      "eigenpair_residual": 3.88162700904383e-09,
+      "seconds": 9.51335929997731
+    },
+    {
+      "kind": "scattered",
+      "support_id": "410947",
+      "support_weight": 638170,
+      "budget": 50000,
+      "attenuation": 0.07834902925552753,
+      "fiedler_energy": 0.01950001193797437,
+      "lower": 0.040233876125298655,
+      "upper": 0.07834902925552753,
+      "projected_gap": 0.005533814879477204,
+      "direct_loss": 0.042272557667935584,
+      "lambda2": 0.036367927651215985,
+      "eigenpair_residual": 3.3146795597704355e-09,
+      "seconds": 13.013273700024001
+    }
+  ],
+  "cut": {
+    "top_vertex_count": 15,
+    "top_squared_norm_mass": 0.9316894130113367,
+    "components_among_top": 1,
+    "cut_weight": 1.0,
+    "cut_edges": 1,
+    "cut_energy_share": 0.5131221828562573,
+    "cut_endpoints": [
+      [
+        "720575940631601659",
+        "720575940616273887"
+      ]
+    ],
+    "bridge_regions": [
+      [
+        "LA_L",
+        1
+      ]
+    ],
+    "top_vertices_remaining_after_threshold": 0
+  },
+  "seconds": 131.35220159997698
+}

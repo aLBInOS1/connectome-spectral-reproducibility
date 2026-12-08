@@ -1,0 +1,13 @@
+{
+  "bridge": [
+    "720575940631601659",
+    "720575940616273887"
+  ],
+  "n_scattered": 128,
+  "bridge_inclusion_probability": 0.008294095793511754,
+  "matched_sets_containing_bridge": [
+    410859,
+    410913,
+    410947
+  ]
+}

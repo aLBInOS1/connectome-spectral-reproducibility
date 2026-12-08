@@ -1,0 +1,349 @@
+{
+  "environment": {
+    "python": "3.12.7",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1"
+  },
+  "sources": {
+    "ConnOrdered_040903.mat": {
+      "url": "https://raw.githubusercontent.com/openworm/VarshneyEtAl2011/3c684013b636d356b133a9bda09fbe27b79b7cbb/ConnOrdered_040903.mat",
+      "sha256": "bd05af64c7d8c14ff44988e0f009b45d1ebe7db0b7194fff341fc4885cc91d38"
+    },
+    "Supplementary-Data-S1.zip": {
+      "url": "https://raw.githubusercontent.com/brain-networks/larval-drosophila-connectome/15e065f5c29f08c96ccd64ea8fe0f51510629009/Supplementary-Data-S1.zip",
+      "sha256": "8c1f43809ed5d527ba61b154e377cc21da26383a75eda8aab85ce05607a72a4c"
+    }
+  },
+  "random_seed": 81027,
+  "random_sample_size": 96,
+  "error_tolerance": 1e-08,
+  "analytic_control": "passed",
+  "graphs": {
+    "celegans": {
+      "n": 279,
+      "m": 2287,
+      "total_weight": 7281.0,
+      "min_strength": 4.0,
+      "lambda2": 3.853263783172411,
+      "lambda3": 4.38879009028572,
+      "inverse_ipr": 1.125189129725763,
+      "max_mass": 0.9426647784222233,
+      "max_mass_id": "PLML",
+      "reference_residual": 8.432040102024776e-14,
+      "reference_graph_name": "celegans",
+      "conditions": [
+        {
+          "dose": 0.1,
+          "budget": 0.4,
+          "uniform_loss": 5.493750858398572e-05,
+          "n_solved": 279,
+          "n_sample": 279,
+          "sample_loss_percentiles": [
+            2.309195923366758e-08,
+            8.57479063254285e-07,
+            2.782624122454891e-06,
+            5.100652085476831e-06,
+            0.09351869122744372
+          ],
+          "max_case": {
+            "graph": "celegans",
+            "fraction_of_min_strength": 0.1,
+            "budget": 0.4,
+            "uniform_loss": 5.493750858398572e-05,
+            "neuron": "PLML",
+            "strength": 4.0,
+            "reference_mode_mass": 0.9426647784222233,
+            "B1": 0.0908571981731866,
+            "B2": 0.09258074717933995,
+            "Bdegree": 0.06236638766702585,
+            "Bcombined": 0.09258074717933995,
+            "upper": 0.1,
+            "D": 0.09351869122744372,
+            "perturbed_lambda2": 3.4929115972160187,
+            "residual": 1.0125543392706179e-13,
+            "perturbed_mode_mass_at_vertex": 0.9755585018928324,
+            "perturbed_max_mode_neuron": "PLML",
+            "validation_groups": "full"
+          },
+          "max_residual": 1.1834006993290386e-13,
+          "score_stats": {
+            "B1": {
+              "median_abs_gap": 3.58595266769503e-09,
+              "maximum_gap": 0.0026614930542571136,
+              "rho": 0.9998773331565163
+            },
+            "B2": {
+              "median_abs_gap": 2.3494510781318922e-09,
+              "maximum_gap": 0.0009379440481037671,
+              "rho": 0.9999961321265568
+            },
+            "Bcombined": {
+              "median_abs_gap": 2.3494510781318922e-09,
+              "maximum_gap": 0.0009379440481037671,
+              "rho": 0.9999961321265568
+            }
+          },
+          "example_largest_improvement": {
+            "graph": "celegans",
+            "fraction_of_min_strength": 0.1,
+            "budget": 0.4,
+            "uniform_loss": 5.493750858398572e-05,
+            "neuron": "PLML",
+            "strength": 4.0,
+            "reference_mode_mass": 0.9426647784222233,
+            "B1": 0.0908571981731866,
+            "B2": 0.09258074717933995,
+            "Bdegree": 0.06236638766702585,
+            "Bcombined": 0.09258074717933995,
+            "upper": 0.1,
+            "D": 0.09351869122744372,
+            "perturbed_lambda2": 3.4929115972160187,
+            "residual": 1.0125543392706179e-13,
+            "perturbed_mode_mass_at_vertex": 0.9755585018928324,
+            "perturbed_max_mode_neuron": "PLML",
+            "validation_groups": "full"
+          },
+          "largest_Bcombined": 0.09258074717933995,
+          "count_improved_over_point01": 0
+        },
+        {
+          "dose": 0.9,
+          "budget": 3.6,
+          "uniform_loss": 0.0004944375772558715,
+          "n_solved": 279,
+          "n_sample": 279,
+          "sample_loss_percentiles": [
+            2.1998832389069634e-07,
+            8.024484149937727e-06,
+            2.6025946170071812e-05,
+            4.8191665504793146e-05,
+            0.8961282094953368
+          ],
+          "max_case": {
+            "graph": "celegans",
+            "fraction_of_min_strength": 0.9,
+            "budget": 3.6,
+            "uniform_loss": 0.0004944375772558715,
+            "neuron": "PLML",
+            "strength": 4.0,
+            "reference_mode_mass": 0.9426647784222233,
+            "B1": 0.8177147835586795,
+            "B2": 0.896010776294585,
+            "Bdegree": 0.8958184875185584,
+            "Bcombined": 0.896010776294585,
+            "upper": 0.9,
+            "D": 0.8961282094953368,
+            "perturbed_lambda2": 0.40024540844489054,
+            "residual": 5.974970088890902e-14,
+            "perturbed_mode_mass_at_vertex": 0.9963529238820439,
+            "perturbed_max_mode_neuron": "PLML",
+            "validation_groups": "full"
+          },
+          "max_residual": 1.3463072597197992e-13,
+          "score_stats": {
+            "B1": {
+              "median_abs_gap": 3.095283648028781e-07,
+              "maximum_gap": 0.6394127688623943,
+              "rho": 0.9881808838643371
+            },
+            "B2": {
+              "median_abs_gap": 1.9747292878680156e-07,
+              "maximum_gap": 0.027645533040976833,
+              "rho": 0.9998972250770813
+            },
+            "Bcombined": {
+              "median_abs_gap": 1.9747292878680156e-07,
+              "maximum_gap": 0.027645533040976833,
+              "rho": 0.9998972250770813
+            }
+          },
+          "example_largest_improvement": {
+            "graph": "celegans",
+            "fraction_of_min_strength": 0.9,
+            "budget": 3.6,
+            "uniform_loss": 0.0004944375772558715,
+            "neuron": "SIADR",
+            "strength": 5.0,
+            "reference_mode_mass": 0.003357471843347986,
+            "B1": 0.0018703204796641018,
+            "B2": 0.6354027703832625,
+            "Bdegree": 0.6353647063149546,
+            "Bcombined": 0.6354027703832625,
+            "upper": 0.72,
+            "D": 0.6381008624863693,
+            "perturbed_lambda2": 1.3944928397426053,
+            "residual": 7.50180148130033e-14,
+            "perturbed_mode_mass_at_vertex": 0.9957847955720776,
+            "perturbed_max_mode_neuron": "SIADR",
+            "validation_groups": "full"
+          },
+          "largest_Bcombined": 0.896010776294585,
+          "count_improved_over_point01": 6
+        }
+      ]
+    },
+    "drosophila": {
+      "n": 2952,
+      "m": 95990,
+      "total_weight": 351828.0,
+      "min_strength": 1.0,
+      "lambda2": 0.38631236429797133,
+      "lambda3": 0.46941711261197183,
+      "inverse_ipr": 10.823358225928532,
+      "max_mass": 0.2628836108984953,
+      "max_mass_id": "15615305",
+      "reference_residual": 5.711997453640714e-13,
+      "reference_graph_name": "drosophila",
+      "conditions": [
+        {
+          "dose": 0.1,
+          "budget": 0.1,
+          "uniform_loss": 2.842297941039372e-07,
+          "n_solved": 168,
+          "n_sample": 96,
+          "sample_loss_percentiles": [
+            3.553601857220201e-12,
+            5.014993975649418e-11,
+            1.189225384834458e-10,
+            8.467443968207533e-10,
+            0.012004967946254053
+          ],
+          "max_case": {
+            "graph": "drosophila",
+            "fraction_of_min_strength": 0.1,
+            "budget": 0.1,
+            "uniform_loss": 2.842297941039372e-07,
+            "neuron": "15615305",
+            "strength": 1.0,
+            "reference_mode_mass": 0.2628836108984953,
+            "B1": 0.010155518926144903,
+            "B2": 0.011683707630927076,
+            "Bdegree": 0.0,
+            "Bcombined": 0.011683707630927076,
+            "upper": 0.1,
+            "D": 0.012004967946254053,
+            "perturbed_lambda2": 0.38167469674733256,
+            "residual": 6.434493708620347e-13,
+            "perturbed_mode_mass_at_vertex": 0.3041274587226129,
+            "perturbed_max_mode_neuron": "15615305",
+            "validation_groups": "low_strength|max_candidate|random|top_combined|top_one_mode"
+          },
+          "max_residual": 7.178467949004766e-13,
+          "score_stats": {
+            "B1": {
+              "median_abs_gap": 0.0,
+              "maximum_gap": 0.00184944902010915,
+              "rho": 0.9999457406402604
+            },
+            "B2": {
+              "median_abs_gap": 0.0,
+              "maximum_gap": 0.00032126031532697663,
+              "rho": 0.9999593054801953
+            },
+            "Bcombined": {
+              "median_abs_gap": 0.0,
+              "maximum_gap": 0.00032126031532697663,
+              "rho": 0.9999593054801953
+            }
+          },
+          "example_largest_improvement": {
+            "graph": "drosophila",
+            "fraction_of_min_strength": 0.1,
+            "budget": 0.1,
+            "uniform_loss": 2.842297941039372e-07,
+            "neuron": "15615305",
+            "strength": 1.0,
+            "reference_mode_mass": 0.2628836108984953,
+            "B1": 0.010155518926144903,
+            "B2": 0.011683707630927076,
+            "Bdegree": 0.0,
+            "Bcombined": 0.011683707630927076,
+            "upper": 0.1,
+            "D": 0.012004967946254053,
+            "perturbed_lambda2": 0.38167469674733256,
+            "residual": 6.434493708620347e-13,
+            "perturbed_mode_mass_at_vertex": 0.3041274587226129,
+            "perturbed_max_mode_neuron": "15615305",
+            "validation_groups": "low_strength|max_candidate|random|top_combined|top_one_mode"
+          },
+          "largest_Bcombined": 0.011683707630927076,
+          "count_improved_over_point01": 0
+        },
+        {
+          "dose": 0.9,
+          "budget": 0.9,
+          "uniform_loss": 2.5580681469354344e-06,
+          "n_solved": 117,
+          "n_sample": 96,
+          "sample_loss_percentiles": [
+            3.17303960883919e-11,
+            4.52180570764682e-10,
+            1.072493371889749e-09,
+            7.621051206774254e-09,
+            0.7579709503945689
+          ],
+          "max_case": {
+            "graph": "drosophila",
+            "fraction_of_min_strength": 0.9,
+            "budget": 0.9,
+            "uniform_loss": 2.5580681469354344e-06,
+            "neuron": "15615305",
+            "strength": 1.0,
+            "reference_mode_mass": 0.2628836108984953,
+            "B1": 0.09139967033530412,
+            "B2": 0.7500339075793648,
+            "Bdegree": 0.7410544003689475,
+            "Bcombined": 0.7500339075793648,
+            "upper": 0.9,
+            "D": 0.7579709503945689,
+            "perturbed_lambda2": 0.0934988143818651,
+            "residual": 5.98397876531575e-13,
+            "perturbed_mode_mass_at_vertex": 0.9931962444357143,
+            "perturbed_max_mode_neuron": "15615305",
+            "validation_groups": "low_strength|max_candidate|random|top_combined|top_one_mode"
+          },
+          "max_residual": 7.605461847129964e-13,
+          "score_stats": {
+            "B1": {
+              "median_abs_gap": 5.016220037091465e-13,
+              "maximum_gap": 0.6665712800592647,
+              "rho": 0.9999186109603907
+            },
+            "B2": {
+              "median_abs_gap": 0.0,
+              "maximum_gap": 0.00793704281520402,
+              "rho": 0.999986435160065
+            },
+            "Bcombined": {
+              "median_abs_gap": 0.0,
+              "maximum_gap": 0.00793704281520402,
+              "rho": 0.999986435160065
+            }
+          },
+          "example_largest_improvement": {
+            "graph": "drosophila",
+            "fraction_of_min_strength": 0.9,
+            "budget": 0.9,
+            "uniform_loss": 2.5580681469354344e-06,
+            "neuron": "5120990",
+            "strength": 1.0,
+            "reference_mode_mass": 2.72691878062655e-08,
+            "B1": 9.480981971299139e-09,
+            "B2": 0.741054401298912,
+            "Bdegree": 0.7410544003689475,
+            "Bcombined": 0.741054401298912,
+            "upper": 0.9,
+            "D": 0.7417347594987234,
+            "perturbed_lambda2": 0.09977105567403238,
+            "residual": 6.007561057599381e-13,
+            "perturbed_mode_mass_at_vertex": 0.9996536924581543,
+            "perturbed_max_mode_neuron": "5120990",
+            "validation_groups": "low_strength|max_candidate|top_combined"
+          },
+          "largest_Bcombined": 0.7500339075793648,
+          "count_improved_over_point01": 6
+        }
+      ]
+    }
+  }
+}

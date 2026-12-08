@@ -1,0 +1,198 @@
+{
+  "release": "FlyWire FAFB v783",
+  "sources": [
+    {
+      "name": "connections_princeton_no_threshold.csv.gz",
+      "url": "https://storage.googleapis.com/flywire-data/codex/data/fafb/783/connections_princeton_no_threshold.csv.gz?generation=1751983882423412",
+      "md5": "694f7e5bd018b83c71eeb0ba55b50e7e",
+      "sha256": "62c2e562a7470bfd32cbb98e36af3daa607ba0822b37223b34f2aa45250a920e",
+      "bytes": 275679780
+    },
+    {
+      "name": "proofread_root_ids_783.npy",
+      "url": "https://zenodo.org/records/10676866/files/proofread_root_ids_783.npy?download=1",
+      "md5": "e0e6c19732fd8c7a4e39a2d170105421",
+      "sha256": "7c7b7e818e9232e5ab64793d52ba20574dbe9da3a6509fbc74193b0f259a01be",
+      "bytes": 1114168
+    }
+  ],
+  "parsing": {
+    "csv_rows": 22285323,
+    "rows_with_nonroot": 0,
+    "weight_with_nonroot": 0,
+    "autapse_rows": 0,
+    "autapse_weight": 0,
+    "directed_pairs_unthresholded": 19773733,
+    "total_weight_unthresholded": 76944499
+  },
+  "graphs": {
+    "1": {
+      "threshold_directed_pairs": 1,
+      "directed_pairs": 19773733,
+      "released_vertices": 139255,
+      "original_components": 177,
+      "isolates_before_lcc": 139,
+      "n": 138988,
+      "m": 16602317,
+      "weight_all_retained_pairs": 76944499,
+      "total_weight": 76942685,
+      "removed_edges_outside_lcc": 110,
+      "min_strength": 1,
+      "count_min_strength": 71,
+      "smallest_strength_counts": [
+        [
+          1,
+          71
+        ],
+        [
+          2,
+          52
+        ],
+        [
+          3,
+          31
+        ],
+        [
+          4,
+          25
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          6
+        ]
+      ]
+    },
+    "5": {
+      "threshold_directed_pairs": 5,
+      "directed_pairs": 3732460,
+      "released_vertices": 139255,
+      "original_components": 875,
+      "isolates_before_lcc": 671,
+      "n": 136997,
+      "m": 3420002,
+      "weight_all_retained_pairs": 50666648,
+      "total_weight": 50575609,
+      "removed_edges_outside_lcc": 2368,
+      "min_strength": 5,
+      "count_min_strength": 96,
+      "smallest_strength_counts": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          96
+        ],
+        [
+          6,
+          51
+        ],
+        [
+          7,
+          30
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          10,
+          47
+        ]
+      ]
+    },
+    "0": {
+      "threshold_directed_pairs": 1,
+      "directed_pairs": 19759058,
+      "released_vertices": 136997,
+      "original_components": 1,
+      "isolates_before_lcc": 0,
+      "n": 136997,
+      "m": 16590089,
+      "weight_all_retained_pairs": 76836562,
+      "total_weight": 76836562,
+      "removed_edges_outside_lcc": 0,
+      "min_strength": 10,
+      "count_min_strength": 1,
+      "smallest_strength_counts": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          10,
+          1
+        ]
+      ]
+    }
+  }
+}
