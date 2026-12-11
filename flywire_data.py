@@ -38,16 +38,17 @@ THRESHOLDS = (1, 5)
 
 
 
-def download_csv(url, path):
+def download_csv(url, path, byte_count=CSV_BYTES):
     # Bounded parallel range requests avoid reading the complete object into RAM.
     block = 4 * (1 << 20)
 
     def fetch(offset):
-        end = min(offset + block, CSV_BYTES) - 1
-        wanted = f"bytes {offset}-{end}/{CSV_BYTES}"
+        end = min(offset + block, byte_count) - 1
+        wanted = f"bytes {offset}-{end}/{byte_count}"
         last_error = None
         for retry in range(4):
-            request = urllib.request.Request(url, headers={"Range": f"bytes={offset}-{end}"})
+            separator = "&" if "?" in url else "?"
+            request = urllib.request.Request(f"{url}{separator}part={offset}", headers={"Range": f"bytes={offset}-{end}"})
             try:
                 with urllib.request.urlopen(request, timeout=30) as response:
                     if response.status != 206 or response.headers.get("Content-Range") != wanted:
@@ -61,12 +62,12 @@ def download_csv(url, path):
                 time.sleep(2**retry)
         raise RuntimeError(f"Cannot download FlyWire segment at {offset}") from last_error
 
-    offsets = list(range(0, CSV_BYTES, block))
+    offsets = list(range(0, byte_count, block))
     with path.open("wb") as file, ThreadPoolExecutor(max_workers=6) as pool:
         for start in range(0, len(offsets), 12):
             for blob in pool.map(fetch, offsets[start:start + 12]):
                 file.write(blob)
-            print(f"Downloaded {file.tell() / 1e6:.0f} MB / {CSV_BYTES / 1e6:.0f} MB", flush=True)
+            print(f"Downloaded {file.tell() / 1e6:.0f} MB / {byte_count / 1e6:.0f} MB", flush=True)
 
 
 def checked_input(data_dir, name):

@@ -1,0 +1,1609 @@
+{
+  "selection_rule": "Intersection of the native largest components, then repeatedly intersect the largest induced components until both graphs are connected.",
+  "same_relative_loss_on_common_set": {
+    "10000": 0.00012996687079480006,
+    "25000": 0.0003249171769870001,
+    "50000": 0.0006498343539740002
+  },
+  "matched_region_rule": "Originally studied Princeton regions which can support the largest relative weight budget in both induced graphs.",
+  "matched_regions": [
+    "AL_L",
+    "AL_R",
+    "AVLP_L",
+    "AVLP_R",
+    "CRE_R",
+    "FB",
+    "GNG",
+    "IPS_L",
+    "IPS_R",
+    "LAL_L",
+    "LAL_R",
+    "LA_L",
+    "LA_R",
+    "LH_L",
+    "LH_R",
+    "LOP_L",
+    "LOP_R",
+    "LO_L",
+    "LO_R",
+    "MB_ML_L",
+    "MB_ML_R",
+    "ME_L",
+    "ME_R",
+    "PLP_L",
+    "PLP_R",
+    "PVLP_L",
+    "PVLP_R",
+    "SAD",
+    "SLP_L",
+    "SLP_R",
+    "SMP_L",
+    "SMP_R",
+    "SPS_L",
+    "SPS_R"
+  ],
+  "data": {
+    "dataset": "FlyWire FAFB v783",
+    "inputs": [
+      {
+        "name": "connections_princeton_no_threshold.csv.gz",
+        "url": "https://storage.googleapis.com/flywire-data/codex/data/fafb/783/connections_princeton_no_threshold.csv.gz?generation=1751983882423412",
+        "md5": "694f7e5bd018b83c71eeb0ba55b50e7e",
+        "sha256": "62c2e562a7470bfd32cbb98e36af3daa607ba0822b37223b34f2aa45250a920e",
+        "bytes": 275679780
+      },
+      {
+        "name": "connections_buhmann_no_threshold.csv.gz",
+        "url": "https://storage.googleapis.com/flywire-data/codex/data/fafb/783/connections_buhmann_no_threshold.csv.gz?generation=1751983864540480",
+        "bytes": 212093967,
+        "sha256": "e40e028b47f9bfc9b6b5a8da534be307eaded1f716b9a39e2c4a586c9f7fc67e",
+        "md5": "8332c0f03acd2419f56f9bbc002a1554",
+        "object_generation": "1751983864540480"
+      },
+      {
+        "name": "proofread_root_ids_783.npy",
+        "url": "https://zenodo.org/records/10676866/files/proofread_root_ids_783.npy?download=1",
+        "md5": "e0e6c19732fd8c7a4e39a2d170105421",
+        "sha256": "7c7b7e818e9232e5ab64793d52ba20574dbe9da3a6509fbc74193b0f259a01be",
+        "bytes": 1114168
+      }
+    ],
+    "n_proofread_roots": 139255,
+    "matched_vertex_counts": [
+      138113
+    ],
+    "detectors": {
+      "princeton": {
+        "retained_csv_rows": 22285323,
+        "components_on_all_proofread_roots": 177,
+        "native_lcc": {
+          "n": 138988,
+          "m": 16602317,
+          "total_weight": 76942685
+        },
+        "common": {
+          "n": 138113,
+          "m": 16598496,
+          "total_weight": 76897620
+        },
+        "group": {
+          "internal_component_sizes": [
+            15
+          ],
+          "internal_pairs": 27,
+          "internal_weight": 708,
+          "external_pairs": 1,
+          "external_weight": 1,
+          "external_edges": [
+            {
+              "inside": "720575940631601659",
+              "outside": "720575940616273887",
+              "weight": 1
+            }
+          ],
+          "vertices_in_native_lcc": 15,
+          "vertices_in_common_set": 0,
+          "original_mode_mass": 0.9316894130113367
+        },
+        "common_region_weights": {
+          "AL_L": 1162556,
+          "AL_R": 1154839,
+          "AME_L": 15695,
+          "AME_R": 17183,
+          "AMMC_L": 216955,
+          "AMMC_R": 211805,
+          "AOTU_L": 268126,
+          "AOTU_R": 285302,
+          "ATL_L": 54496,
+          "ATL_R": 49489,
+          "AVLP_L": 2053017,
+          "AVLP_R": 2613011,
+          "BU_L": 7283,
+          "BU_R": 13060,
+          "CAN_L": 18426,
+          "CAN_R": 21366,
+          "CRE_L": 492022,
+          "CRE_R": 505060,
+          "EB": 403081,
+          "EPA_L": 78305,
+          "EPA_R": 62226,
+          "FB": 1173247,
+          "FLA_L": 137028,
+          "FLA_R": 172471,
+          "GA_L": 21794,
+          "GA_R": 12540,
+          "GNG": 4225748,
+          "GOR_L": 104026,
+          "GOR_R": 101501,
+          "IB_L": 210931,
+          "IB_R": 226952,
+          "ICL_L": 436324,
+          "ICL_R": 465960,
+          "IPS_L": 707834,
+          "IPS_R": 651734,
+          "LAL_L": 576526,
+          "LAL_R": 548014,
+          "LA_L": 611080,
+          "LA_R": 934852,
+          "LH_L": 808374,
+          "LH_R": 843019,
+          "LOP_L": 1865871,
+          "LOP_R": 2585428,
+          "LO_L": 5004110,
+          "LO_R": 5069272,
+          "MB_CA_L": 337420,
+          "MB_CA_R": 301793,
+          "MB_ML_L": 606522,
+          "MB_ML_R": 519319,
+          "MB_PED_L": 219318,
+          "MB_PED_R": 204162,
+          "MB_VL_L": 164382,
+          "MB_VL_R": 200640,
+          "ME_L": 11171277,
+          "ME_R": 11977628,
+          "NO": 157133,
+          "OCG": 32233,
+          "PB": 126873,
+          "PLP_L": 1001579,
+          "PLP_R": 871153,
+          "PRW": 471485,
+          "PVLP_L": 1249752,
+          "PVLP_R": 935238,
+          "SAD": 879731,
+          "SCL_L": 326441,
+          "SCL_R": 363750,
+          "SIP_L": 283155,
+          "SIP_R": 291952,
+          "SLP_L": 737133,
+          "SLP_R": 907835,
+          "SMP_L": 1084017,
+          "SMP_R": 1171826,
+          "SPS_L": 781505,
+          "SPS_R": 980576,
+          "UNASGD": 30490,
+          "VES_L": 350360,
+          "VES_R": 364208,
+          "WED_L": 270608,
+          "WED_R": 328187
+        },
+        "native_region_weights": {
+          "AL_L": 1162560,
+          "AL_R": 1154854,
+          "AME_L": 15695,
+          "AME_R": 17183,
+          "AMMC_L": 217013,
+          "AMMC_R": 211817,
+          "AOTU_L": 268126,
+          "AOTU_R": 285302,
+          "ATL_L": 54496,
+          "ATL_R": 49491,
+          "AVLP_L": 2053017,
+          "AVLP_R": 2613011,
+          "BU_L": 7283,
+          "BU_R": 13060,
+          "CAN_L": 18426,
+          "CAN_R": 21366,
+          "CRE_L": 492022,
+          "CRE_R": 505060,
+          "EB": 403081,
+          "EPA_L": 78305,
+          "EPA_R": 62226,
+          "FB": 1173250,
+          "FLA_L": 137028,
+          "FLA_R": 172471,
+          "GA_L": 21794,
+          "GA_R": 12540,
+          "GNG": 4226741,
+          "GOR_L": 104026,
+          "GOR_R": 101501,
+          "IB_L": 210932,
+          "IB_R": 226952,
+          "ICL_L": 436329,
+          "ICL_R": 465964,
+          "IPS_L": 707900,
+          "IPS_R": 651766,
+          "LAL_L": 576527,
+          "LAL_R": 548014,
+          "LA_L": 638170,
+          "LA_R": 950450,
+          "LH_L": 808374,
+          "LH_R": 843019,
+          "LOP_L": 1865871,
+          "LOP_R": 2585428,
+          "LO_L": 5004110,
+          "LO_R": 5069272,
+          "MB_CA_L": 337420,
+          "MB_CA_R": 301805,
+          "MB_ML_L": 606522,
+          "MB_ML_R": 519319,
+          "MB_PED_L": 219318,
+          "MB_PED_R": 204162,
+          "MB_VL_L": 164382,
+          "MB_VL_R": 200640,
+          "ME_L": 11172000,
+          "ME_R": 11977638,
+          "NO": 157133,
+          "OCG": 32233,
+          "PB": 126878,
+          "PLP_L": 1001579,
+          "PLP_R": 871153,
+          "PRW": 471485,
+          "PVLP_L": 1249752,
+          "PVLP_R": 935238,
+          "SAD": 879889,
+          "SCL_L": 326441,
+          "SCL_R": 363750,
+          "SIP_L": 283155,
+          "SIP_R": 291952,
+          "SLP_L": 737133,
+          "SLP_R": 907835,
+          "SMP_L": 1084017,
+          "SMP_R": 1171841,
+          "SPS_L": 781560,
+          "SPS_R": 980645,
+          "UNASGD": 30624,
+          "VES_L": 350360,
+          "VES_R": 364208,
+          "WED_L": 270608,
+          "WED_R": 328187
+        }
+      },
+      "buhmann": {
+        "retained_csv_rows": 16847997,
+        "components_on_all_proofread_roots": 705,
+        "native_lcc": {
+          "n": 138113,
+          "m": 13084026,
+          "total_weight": 54484496
+        },
+        "common": {
+          "n": 138113,
+          "m": 13084026,
+          "total_weight": 54484496
+        },
+        "group": {
+          "internal_component_sizes": [
+            8,
+            7
+          ],
+          "internal_pairs": 19,
+          "internal_weight": 229,
+          "external_pairs": 0,
+          "external_weight": 0,
+          "external_edges": [],
+          "vertices_in_native_lcc": 0,
+          "vertices_in_common_set": 0
+        },
+        "common_region_weights": {
+          "AL_L": 760542,
+          "AL_R": 727451,
+          "AME_L": 11001,
+          "AME_R": 12524,
+          "AMMC_L": 98011,
+          "AMMC_R": 101793,
+          "AOTU_L": 182479,
+          "AOTU_R": 215603,
+          "ATL_L": 37726,
+          "ATL_R": 33747,
+          "AVLP_L": 1510021,
+          "AVLP_R": 2000857,
+          "BU_L": 4097,
+          "BU_R": 10029,
+          "CAN_L": 13368,
+          "CAN_R": 15540,
+          "CRE_L": 322237,
+          "CRE_R": 342435,
+          "EB": 282714,
+          "EPA_L": 58224,
+          "EPA_R": 47698,
+          "FB": 897766,
+          "FLA_L": 99577,
+          "FLA_R": 129153,
+          "GA_L": 15863,
+          "GA_R": 10283,
+          "GNG": 2713213,
+          "GOR_L": 76258,
+          "GOR_R": 76880,
+          "IB_L": 142166,
+          "IB_R": 158215,
+          "ICL_L": 327927,
+          "ICL_R": 360940,
+          "IPS_L": 500696,
+          "IPS_R": 480261,
+          "LAL_L": 432296,
+          "LAL_R": 437642,
+          "LA_L": 160744,
+          "LA_R": 273732,
+          "LH_L": 602473,
+          "LH_R": 664653,
+          "LOP_L": 1189689,
+          "LOP_R": 1901109,
+          "LO_L": 3792886,
+          "LO_R": 3877311,
+          "MB_CA_L": 263221,
+          "MB_CA_R": 230379,
+          "MB_ML_L": 325421,
+          "MB_ML_R": 250422,
+          "MB_PED_L": 133514,
+          "MB_PED_R": 124306,
+          "MB_VL_L": 94051,
+          "MB_VL_R": 113967,
+          "ME_L": 7712403,
+          "ME_R": 8821540,
+          "NO": 103904,
+          "OCG": 10030,
+          "PB": 63306,
+          "PLP_L": 746323,
+          "PLP_R": 664786,
+          "PRW": 352333,
+          "PVLP_L": 895615,
+          "PVLP_R": 704599,
+          "SAD": 527408,
+          "SCL_L": 245157,
+          "SCL_R": 280743,
+          "SIP_L": 197040,
+          "SIP_R": 229288,
+          "SLP_L": 544953,
+          "SLP_R": 723028,
+          "SMP_L": 816580,
+          "SMP_R": 898333,
+          "SPS_L": 569251,
+          "SPS_R": 731877,
+          "UNASGD": 4185,
+          "VES_L": 263765,
+          "VES_R": 282167,
+          "WED_L": 196091,
+          "WED_R": 254680
+        }
+      }
+    },
+    "top15_princeton_root_ids": [
+      "720575940619044123",
+      "720575940616699846",
+      "720575940621982630",
+      "720575940622128566",
+      "720575940616422815",
+      "720575940609389660",
+      "720575940628300431",
+      "720575940631124540",
+      "720575940640550973",
+      "720575940640551485",
+      "720575940616263391",
+      "720575940627193956",
+      "720575940635490912",
+      "720575940615602850",
+      "720575940631601659"
+    ],
+    "original_regions": [
+      "AL_L",
+      "AL_R",
+      "AVLP_L",
+      "AVLP_R",
+      "CRE_R",
+      "FB",
+      "GNG",
+      "IPS_L",
+      "IPS_R",
+      "LAL_L",
+      "LAL_R",
+      "LA_L",
+      "LA_R",
+      "LH_L",
+      "LH_R",
+      "LOP_L",
+      "LOP_R",
+      "LO_L",
+      "LO_R",
+      "MB_ML_L",
+      "MB_ML_R",
+      "ME_L",
+      "ME_R",
+      "PLP_L",
+      "PLP_R",
+      "PVLP_L",
+      "PVLP_R",
+      "SAD",
+      "SLP_L",
+      "SLP_R",
+      "SMP_L",
+      "SMP_R",
+      "SPS_L",
+      "SPS_R"
+    ]
+  },
+  "single_neuron_ablation": [
+    {
+      "graph": "celegans",
+      "tau": 0.1,
+      "scenarios": 279,
+      "tightened_at_least_0_01_pp": 3,
+      "largest_tightening_pp": 0.17235490061533465,
+      "degree_dominates_both_ritz_bounds": 0,
+      "candidates_for_max_before": 1,
+      "candidates_for_max_after": 1,
+      "direct_if_width_over_0_01_pp_before": 279,
+      "direct_if_width_over_0_01_pp_after": 279
+    },
+    {
+      "graph": "celegans",
+      "tau": 0.9,
+      "scenarios": 279,
+      "tightened_at_least_0_01_pp": 10,
+      "largest_tightening_pp": 0.09613058663768853,
+      "degree_dominates_both_ritz_bounds": 0,
+      "candidates_for_max_before": 1,
+      "candidates_for_max_after": 1,
+      "direct_if_width_over_0_01_pp_before": 279,
+      "direct_if_width_over_0_01_pp_after": 279
+    },
+    {
+      "graph": "drosophila",
+      "tau": 0.1,
+      "scenarios": 2952,
+      "tightened_at_least_0_01_pp": 2,
+      "largest_tightening_pp": 0.15281887047821735,
+      "degree_dominates_both_ritz_bounds": 0,
+      "candidates_for_max_before": 80,
+      "candidates_for_max_after": 70,
+      "direct_if_width_over_0_01_pp_before": 2918,
+      "direct_if_width_over_0_01_pp_after": 2918
+    },
+    {
+      "graph": "drosophila",
+      "tau": 0.9,
+      "scenarios": 2952,
+      "tightened_at_least_0_01_pp": 10,
+      "largest_tightening_pp": 0.8979507210417292,
+      "degree_dominates_both_ritz_bounds": 0,
+      "candidates_for_max_before": 6,
+      "candidates_for_max_after": 6,
+      "direct_if_width_over_0_01_pp_before": 2952,
+      "direct_if_width_over_0_01_pp_after": 2952
+    },
+    {
+      "graph": "FlyWire",
+      "tau": 0.1,
+      "scenarios": 138988,
+      "tightened_at_least_0_01_pp": 0,
+      "largest_tightening_pp": 7.828050677749574e-05,
+      "degree_dominates_both_ritz_bounds": 125187,
+      "candidates_for_max_before": 880,
+      "candidates_for_max_after": 880,
+      "direct_if_width_over_0_01_pp_before": 98582,
+      "direct_if_width_over_0_01_pp_after": 98582
+    },
+    {
+      "graph": "FlyWire",
+      "tau": 0.9,
+      "scenarios": 138988,
+      "tightened_at_least_0_01_pp": 4,
+      "largest_tightening_pp": 0.08789948147723416,
+      "degree_dominates_both_ritz_bounds": 122141,
+      "candidates_for_max_before": 880,
+      "candidates_for_max_after": 880,
+      "direct_if_width_over_0_01_pp_before": 137713,
+      "direct_if_width_over_0_01_pp_after": 137713
+    }
+  ],
+  "numerical_margin": {
+    "residual_multipliers": [
+      1,
+      100
+    ],
+    "arithmetic_pad": 2e-12,
+    "interpretation": "Sensitivity to conservative windows about the ordered numerical eigenvalues; not interval-arithmetic certificates of their ordering."
+  },
+  "python": "3.12.7",
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "variants": {
+    "princeton_native": {
+      "n": 138988,
+      "m": 16602317,
+      "total_weight": 76942685,
+      "reference_spectrum": {
+        "values": [
+          0.03797314981667452,
+          0.04554778221134099,
+          0.05801953607661813
+        ],
+        "eigenvalue_ordering": "Three smallest nonzero modes in two independent LOBPCG starts",
+        "runs": [
+          {
+            "seed": 8151,
+            "values": [
+              0.03797314981667452,
+              0.04554778221134099,
+              0.05801953607661813
+            ],
+            "residuals": [
+              2.2868777125401002e-09,
+              7.646248624558086e-10,
+              2.275271753591869e-09
+            ]
+          },
+          {
+            "seed": 19733,
+            "values": [
+              0.037973149816684974,
+              0.04554778221134071,
+              0.05801953607661841
+            ],
+            "residuals": [
+              2.294694502993805e-09,
+              1.8670486044232777e-09,
+              3.876642917083522e-09
+            ]
+          }
+        ],
+        "windows": {
+          "1": [
+            [
+              0.037973147519980016,
+              0.04554778034229211,
+              0.05801953219797522
+            ],
+            [
+              0.037973152113379476,
+              0.04554778408038959,
+              0.05801953995526132
+            ]
+          ],
+          "100": [
+            [
+              0.03797292034522422,
+              0.045547595504480266,
+              0.058019148410326425
+            ],
+            [
+              0.037973379288135274,
+              0.04554796891820143,
+              0.058019923742910116
+            ]
+          ]
+        }
+      },
+      "budgets": {
+        "10000": 10000.0,
+        "25000": 25000.0,
+        "50000": 50000.0
+      },
+      "screening": [
+        {
+          "level": 10000,
+          "n_regions": 34,
+          "excluded_by_attenuation": 28,
+          "excluded_by_temple": 33,
+          "excluded_by_temple_100x": 33,
+          "n_direct": 0,
+          "max_baseline_uncertainty_shift": 6.043055534643571e-06,
+          "largest_other_upper": 2.5278011024365554e-06,
+          "largest_other_upper_100x": 8.570856637080126e-06,
+          "left_lamina": {
+            "graph": "princeton_native",
+            "region": "LA_L",
+            "level": 10000,
+            "budget": 10000.0,
+            "uniform_loss": 0.00012996687079480006,
+            "support_weight": 638170,
+            "attenuation": 0.015669805851105504,
+            "fiedler_energy": 0.037970571282059565,
+            "rayleigh": 0.03737815833662959,
+            "residual_norm": 0.0004485158290942775,
+            "lower": 0.01566874180618172,
+            "upper": 0.015669805851105504,
+            "gap": 0.00745589897051125,
+            "lower_1x": 0.015668682219122654,
+            "upper_1x": 0.015669805851105504,
+            "lower_100x": 0.01566279341139576,
+            "upper_100x": 0.015669805851105504,
+            "gap_100x": 0.007455715187310787,
+            "decision_lower": 0.01566279341139576,
+            "decision_upper": 0.015669805851105504,
+            "direct_loss": null,
+            "direct_lambda2": null,
+            "direct_residual": null,
+            "seconds": null
+          },
+          "left_lamina_rank_range": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_nominal": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_100x": [
+            1,
+            1
+          ],
+          "candidates_nominal": [
+            "LA_L"
+          ],
+          "candidates_100x": [
+            "LA_L"
+          ],
+          "best_lower_region": "LA_L",
+          "best_lower": {
+            "graph": "princeton_native",
+            "region": "LA_L",
+            "level": 10000,
+            "budget": 10000.0,
+            "uniform_loss": 0.00012996687079480006,
+            "support_weight": 638170,
+            "attenuation": 0.015669805851105504,
+            "fiedler_energy": 0.037970571282059565,
+            "rayleigh": 0.03737815833662959,
+            "residual_norm": 0.0004485158290942775,
+            "lower": 0.01566874180618172,
+            "upper": 0.015669805851105504,
+            "gap": 0.00745589897051125,
+            "lower_1x": 0.015668682219122654,
+            "upper_1x": 0.015669805851105504,
+            "lower_100x": 0.01566279341139576,
+            "upper_100x": 0.015669805851105504,
+            "gap_100x": 0.007455715187310787,
+            "decision_lower": 0.01566279341139576,
+            "decision_upper": 0.015669805851105504,
+            "direct_loss": null,
+            "direct_lambda2": null,
+            "direct_residual": null,
+            "seconds": null
+          },
+          "remaining_maximizer_candidates": [
+            "LA_L"
+          ]
+        },
+        {
+          "level": 25000,
+          "n_regions": 34,
+          "excluded_by_attenuation": 28,
+          "excluded_by_temple": 33,
+          "excluded_by_temple_100x": 33,
+          "n_direct": 0,
+          "max_baseline_uncertainty_shift": 6.043305925240716e-06,
+          "largest_other_upper": 1.5799594130450068e-05,
+          "largest_other_upper_100x": 2.1842900055690784e-05,
+          "left_lamina": {
+            "graph": "princeton_native",
+            "region": "LA_L",
+            "level": 25000,
+            "budget": 25000.0,
+            "uniform_loss": 0.0003249171769870001,
+            "support_weight": 638170,
+            "attenuation": 0.039174514627763765,
+            "fiedler_energy": 0.037970571282059565,
+            "rayleigh": 0.03648567111656143,
+            "residual_norm": 0.0011212895914664794,
+            "lower": 0.039171854515474336,
+            "upper": 0.039174514627763765,
+            "gap": 0.0072777988342791824,
+            "lower_1x": 0.039171796349932175,
+            "upper_1x": 0.039174514627763765,
+            "lower_100x": 0.039166048150674704,
+            "upper_100x": 0.039174514627763765,
+            "gap_100x": 0.007277619439569109,
+            "decision_lower": 0.039166048150674704,
+            "decision_upper": 0.039174514627763765,
+            "direct_loss": null,
+            "direct_lambda2": null,
+            "direct_residual": null,
+            "seconds": null
+          },
+          "left_lamina_rank_range": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_nominal": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_100x": [
+            1,
+            1
+          ],
+          "candidates_nominal": [
+            "LA_L"
+          ],
+          "candidates_100x": [
+            "LA_L"
+          ],
+          "best_lower_region": "LA_L",
+          "best_lower": {
+            "graph": "princeton_native",
+            "region": "LA_L",
+            "level": 25000,
+            "budget": 25000.0,
+            "uniform_loss": 0.0003249171769870001,
+            "support_weight": 638170,
+            "attenuation": 0.039174514627763765,
+            "fiedler_energy": 0.037970571282059565,
+            "rayleigh": 0.03648567111656143,
+            "residual_norm": 0.0011212895914664794,
+            "lower": 0.039171854515474336,
+            "upper": 0.039174514627763765,
+            "gap": 0.0072777988342791824,
+            "lower_1x": 0.039171796349932175,
+            "upper_1x": 0.039174514627763765,
+            "lower_100x": 0.039166048150674704,
+            "upper_100x": 0.039174514627763765,
+            "gap_100x": 0.007277619439569109,
+            "decision_lower": 0.039166048150674704,
+            "decision_upper": 0.039174514627763765,
+            "direct_loss": null,
+            "direct_lambda2": null,
+            "direct_residual": null,
+            "seconds": null
+          },
+          "remaining_maximizer_candidates": [
+            "LA_L"
+          ]
+        },
+        {
+          "level": 50000,
+          "n_regions": 34,
+          "excluded_by_attenuation": 28,
+          "excluded_by_temple": 33,
+          "excluded_by_temple_100x": 33,
+          "n_direct": 1,
+          "max_baseline_uncertainty_shift": 6.044419017525726e-06,
+          "largest_other_upper": 6.389862587463657e-05,
+          "largest_other_upper_100x": 6.994285746597662e-05,
+          "left_lamina": {
+            "graph": "princeton_native",
+            "region": "LA_L",
+            "level": 50000,
+            "budget": 50000.0,
+            "uniform_loss": 0.0006498343539740002,
+            "support_weight": 638170,
+            "attenuation": 0.07834902925552753,
+            "fiedler_energy": 0.037970571282059565,
+            "rayleigh": 0.034998192416447846,
+            "residual_norm": 0.002242579195424813,
+            "lower": 0.07834370903096188,
+            "upper": 0.07834902925552753,
+            "gap": 0.006980965273892387,
+            "lower_1x": 0.07834365323461445,
+            "upper_1x": 0.07834902925552753,
+            "lower_100x": 0.0783381393828062,
+            "upper_100x": 0.07834902925552753,
+            "gap_100x": 0.00698079319333296,
+            "decision_lower": 0.0783381393828062,
+            "decision_upper": 0.07834902925552753,
+            "direct_loss": 0.0783440694384564,
+            "direct_lambda2": 0.03499817873064006,
+            "direct_residual": 2.7473640107837207e-09,
+            "seconds": 23.066344700055197
+          },
+          "left_lamina_rank_range": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_nominal": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_100x": [
+            1,
+            1
+          ],
+          "candidates_nominal": [
+            "LA_L"
+          ],
+          "candidates_100x": [
+            "LA_L"
+          ],
+          "best_lower_region": "LA_L",
+          "best_lower": {
+            "graph": "princeton_native",
+            "region": "LA_L",
+            "level": 50000,
+            "budget": 50000.0,
+            "uniform_loss": 0.0006498343539740002,
+            "support_weight": 638170,
+            "attenuation": 0.07834902925552753,
+            "fiedler_energy": 0.037970571282059565,
+            "rayleigh": 0.034998192416447846,
+            "residual_norm": 0.002242579195424813,
+            "lower": 0.07834370903096188,
+            "upper": 0.07834902925552753,
+            "gap": 0.006980965273892387,
+            "lower_1x": 0.07834365323461445,
+            "upper_1x": 0.07834902925552753,
+            "lower_100x": 0.0783381393828062,
+            "upper_100x": 0.07834902925552753,
+            "gap_100x": 0.00698079319333296,
+            "decision_lower": 0.0783381393828062,
+            "decision_upper": 0.07834902925552753,
+            "direct_loss": 0.0783440694384564,
+            "direct_lambda2": 0.03499817873064006,
+            "direct_residual": 2.7473640107837207e-09,
+            "seconds": 23.066344700055197
+          },
+          "remaining_maximizer_candidates": [
+            "LA_L"
+          ]
+        }
+      ],
+      "fixed_bridge": [
+        {
+          "graph": "princeton_native_bridge_fixed",
+          "region": "LA_L",
+          "level": 10000,
+          "budget": 10000.0,
+          "uniform_loss": 0.00012996687079480006,
+          "support_weight": 638169,
+          "attenuation": 0.015669830405425522,
+          "fiedler_energy": 0.018485705758199824,
+          "rayleigh": 0.037683481942519435,
+          "residual_norm": 0.0031107373269326872,
+          "lower": 0.007628228776215051,
+          "upper": 0.015669830405425522,
+          "gap": 0.0071505742462265875,
+          "lower_1x": 0.007628168702849103,
+          "upper_1x": 0.015669830405425522,
+          "lower_100x": 0.007622231792377421,
+          "upper_100x": 0.015669830405425522,
+          "gap_100x": 0.0071503904630307105,
+          "decision_lower": 0.00769749847465051,
+          "decision_upper": 0.0077230996337156466,
+          "direct_loss": 0.007710299131400311,
+          "direct_lambda2": 0.03768036547262648,
+          "direct_residual": 2.5837416234785515e-09,
+          "seconds": 25.295104900142178
+        },
+        {
+          "graph": "princeton_native_bridge_fixed",
+          "region": "LA_L",
+          "level": 25000,
+          "budget": 25000.0,
+          "uniform_loss": 0.0003249171769870001,
+          "support_weight": 638169,
+          "attenuation": 0.039174576013563805,
+          "fiedler_energy": 0.018485705758199824,
+          "rayleigh": 0.03724898013128605,
+          "residual_norm": 0.00777684333977023,
+          "lower": 0.019070571940557612,
+          "upper": 0.039174576013563805,
+          "gap": 0.006514487023567508,
+          "lower_1x": 0.019070512559248298,
+          "upper_1x": 0.039174576013563805,
+          "lower_100x": 0.019064644103129025,
+          "upper_100x": 0.039174576013563805,
+          "gap_100x": 0.006514307628868898,
+          "decision_lower": 0.01958349697642947,
+          "decision_upper": 0.019607749749511072,
+          "direct_loss": 0.019595623436114984,
+          "direct_lambda2": 0.037229042272183786,
+          "direct_residual": 2.3550027353932083e-09,
+          "seconds": 29.898011800134555
+        },
+        {
+          "graph": "princeton_native_bridge_fixed",
+          "region": "LA_L",
+          "level": 50000,
+          "budget": 50000.0,
+          "uniform_loss": 0.0006498343539740002,
+          "support_weight": 638169,
+          "attenuation": 0.07834915202712761,
+          "fiedler_energy": 0.018485705758199824,
+          "rayleigh": 0.03652481044589708,
+          "residual_norm": 0.015553686694500093,
+          "lower": 0.03814114388112866,
+          "upper": 0.07834915202712761,
+          "gap": 0.005454341652469059,
+          "lower_1x": 0.03814108565324692,
+          "upper_1x": 0.07834915202712761,
+          "lower_100x": 0.03813533128771507,
+          "upper_100x": 0.07834915202712761,
+          "gap_100x": 0.005454169571932552,
+          "decision_lower": 0.04031799552316806,
+          "decision_upper": 0.040347240569589604,
+          "direct_loss": 0.04033261813461053,
+          "direct_lambda2": 0.03644159326575023,
+          "direct_residual": 3.3504499362219658e-09,
+          "seconds": 32.202174299862236
+        }
+      ]
+    },
+    "princeton_common": {
+      "n": 138113,
+      "m": 16598496,
+      "total_weight": 76897620,
+      "reference_spectrum": {
+        "values": [
+          0.10883238317055176,
+          0.12871551862928887,
+          0.14281172598766512
+        ],
+        "eigenvalue_ordering": "Three smallest nonzero modes in two independent LOBPCG starts",
+        "runs": [
+          {
+            "seed": 8151,
+            "values": [
+              0.10883238317055063,
+              0.12871551862929137,
+              0.14281172598766406
+            ],
+            "residuals": [
+              1.1255147286284706e-09,
+              5.866069619801731e-10,
+              2.3514155448867694e-09
+            ]
+          },
+          {
+            "seed": 19733,
+            "values": [
+              0.10883238317055176,
+              0.12871551862928887,
+              0.14281172598766512
+            ],
+            "residuals": [
+              5.236660073300605e-10,
+              8.262121182145682e-10,
+              1.4897025591955774e-09
+            ]
+          }
+        ],
+        "windows": {
+          "1": [
+            [
+              0.1088323820430359,
+              0.12871551780107676,
+              0.14281172363424852
+            ],
+            [
+              0.10883238429806649,
+              0.12871551945750348,
+              0.14281172834108066
+            ]
+          ],
+          "100": [
+            [
+              0.10883227061707777,
+              0.12871543600607704,
+              0.14281149084410957
+            ],
+            [
+              0.10883249572402462,
+              0.1287156012525032,
+              0.1428119611312196
+            ]
+          ]
+        }
+      },
+      "budgets": {
+        "10000": 9994.143042967633,
+        "25000": 24985.35760741908,
+        "50000": 49970.71521483816
+      },
+      "screening": [
+        {
+          "level": 10000,
+          "n_regions": 34,
+          "excluded_by_attenuation": 28,
+          "excluded_by_temple": 33,
+          "excluded_by_temple_100x": 33,
+          "n_direct": 1,
+          "max_baseline_uncertainty_shift": 1.034244049735733e-06,
+          "largest_other_upper": 1.1788072991736342e-05,
+          "largest_other_upper_100x": 1.2822317041472076e-05,
+          "left_lamina": {
+            "graph": "princeton_common",
+            "region": "LA_L",
+            "level": 10000,
+            "budget": 9994.143042967633,
+            "uniform_loss": 0.00012996687079480006,
+            "support_weight": 611080,
+            "attenuation": 0.016354884864449228,
+            "fiedler_energy": 0.1087736280857928,
+            "rayleigh": 0.10705340300692405,
+            "residual_norm": 0.0027397290631859454,
+            "lower": 0.01634605539088363,
+            "upper": 0.016354884864449228,
+            "gap": 0.019556988134914924,
+            "lower_1x": 0.016346045181739988,
+            "upper_1x": 0.016354884864449228,
+            "lower_100x": 0.016345038085372687,
+            "upper_100x": 0.016354884864449228,
+            "gap_100x": 0.01955690686099623,
+            "decision_lower": 0.016345038085372687,
+            "decision_upper": 0.01634919102437038,
+            "direct_loss": 0.016346172716298235,
+            "direct_lambda2": 0.10705339023811956,
+            "direct_residual": 2.177743459934361e-09,
+            "seconds": 20.712457799818367
+          },
+          "left_lamina_rank_range": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_nominal": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_100x": [
+            1,
+            1
+          ],
+          "candidates_nominal": [
+            "LA_L"
+          ],
+          "candidates_100x": [
+            "LA_L"
+          ],
+          "best_lower_region": "LA_L",
+          "best_lower": {
+            "graph": "princeton_common",
+            "region": "LA_L",
+            "level": 10000,
+            "budget": 9994.143042967633,
+            "uniform_loss": 0.00012996687079480006,
+            "support_weight": 611080,
+            "attenuation": 0.016354884864449228,
+            "fiedler_energy": 0.1087736280857928,
+            "rayleigh": 0.10705340300692405,
+            "residual_norm": 0.0027397290631859454,
+            "lower": 0.01634605539088363,
+            "upper": 0.016354884864449228,
+            "gap": 0.019556988134914924,
+            "lower_1x": 0.016346045181739988,
+            "upper_1x": 0.016354884864449228,
+            "lower_100x": 0.016345038085372687,
+            "upper_100x": 0.016354884864449228,
+            "gap_100x": 0.01955690686099623,
+            "decision_lower": 0.016345038085372687,
+            "decision_upper": 0.01634919102437038,
+            "direct_loss": 0.016346172716298235,
+            "direct_lambda2": 0.10705339023811956,
+            "direct_residual": 2.177743459934361e-09,
+            "seconds": 20.712457799818367
+          },
+          "remaining_maximizer_candidates": [
+            "LA_L"
+          ]
+        },
+        {
+          "level": 25000,
+          "n_regions": 34,
+          "excluded_by_attenuation": 28,
+          "excluded_by_temple": 33,
+          "excluded_by_temple_100x": 33,
+          "n_direct": 1,
+          "max_baseline_uncertainty_shift": 1.0344362295633402e-06,
+          "largest_other_upper": 7.286654048788144e-05,
+          "largest_other_upper_100x": 7.390097671744478e-05,
+          "left_lamina": {
+            "graph": "princeton_common",
+            "region": "LA_L",
+            "level": 25000,
+            "budget": 24985.35760741908,
+            "uniform_loss": 0.0003249171769870001,
+            "support_weight": 611080,
+            "attenuation": 0.04088721216112306,
+            "fiedler_energy": 0.1087736280857928,
+            "rayleigh": 0.10438493276147671,
+            "residual_norm": 0.006849322655779073,
+            "lower": 0.04086513847726203,
+            "upper": 0.04088721216112306,
+            "gap": 0.01906776714918744,
+            "lower_1x": 0.04086512852213897,
+            "upper_1x": 0.04088721216112306,
+            "lower_100x": 0.040864146529193124,
+            "upper_100x": 0.04088721216112306,
+            "gap_100x": 0.019067687902208405,
+            "decision_lower": 0.040864146529193124,
+            "decision_upper": 0.04086970980874349,
+            "direct_loss": 0.04086587395784902,
+            "direct_lambda2": 0.10438485271737166,
+            "direct_residual": 3.0950934923818343e-09,
+            "seconds": 21.82104970002547
+          },
+          "left_lamina_rank_range": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_nominal": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_100x": [
+            1,
+            1
+          ],
+          "candidates_nominal": [
+            "LA_L"
+          ],
+          "candidates_100x": [
+            "LA_L"
+          ],
+          "best_lower_region": "LA_L",
+          "best_lower": {
+            "graph": "princeton_common",
+            "region": "LA_L",
+            "level": 25000,
+            "budget": 24985.35760741908,
+            "uniform_loss": 0.0003249171769870001,
+            "support_weight": 611080,
+            "attenuation": 0.04088721216112306,
+            "fiedler_energy": 0.1087736280857928,
+            "rayleigh": 0.10438493276147671,
+            "residual_norm": 0.006849322655779073,
+            "lower": 0.04086513847726203,
+            "upper": 0.04088721216112306,
+            "gap": 0.01906776714918744,
+            "lower_1x": 0.04086512852213897,
+            "upper_1x": 0.04088721216112306,
+            "lower_100x": 0.040864146529193124,
+            "upper_100x": 0.04088721216112306,
+            "gap_100x": 0.019067687902208405,
+            "decision_lower": 0.040864146529193124,
+            "decision_upper": 0.04086970980874349,
+            "direct_loss": 0.04086587395784902,
+            "direct_lambda2": 0.10438485271737166,
+            "direct_residual": 3.0950934923818343e-09,
+            "seconds": 21.82104970002547
+          },
+          "remaining_maximizer_candidates": [
+            "LA_L"
+          ]
+        },
+        {
+          "level": 50000,
+          "n_regions": 34,
+          "excluded_by_attenuation": 28,
+          "excluded_by_temple": 33,
+          "excluded_by_temple_100x": 33,
+          "n_direct": 2,
+          "max_baseline_uncertainty_shift": 1.0355160656727591e-06,
+          "largest_other_upper": 0.0002938373008338768,
+          "largest_other_upper_100x": 0.00029487245043324783,
+          "left_lamina": {
+            "graph": "princeton_common",
+            "region": "LA_L",
+            "level": 50000,
+            "budget": 49970.71521483816,
+            "uniform_loss": 0.0006498343539740002,
+            "support_weight": 611080,
+            "attenuation": 0.08177442432224612,
+            "fiedler_energy": 0.1087736280857928,
+            "rayleigh": 0.09993748235239781,
+            "residual_norm": 0.013698645310101,
+            "lower": 0.08173027695455959,
+            "upper": 0.08177442432224612,
+            "gap": 0.01825239883964161,
+            "lower_1x": 0.08173026742280398,
+            "upper_1x": 0.08177442432224612,
+            "lower_100x": 0.08172932726889381,
+            "upper_100x": 0.08177442432224612,
+            "gap_100x": 0.018252322970895365,
+            "decision_lower": 0.0817301273049823,
+            "decision_upper": 0.0817363404337349,
+            "direct_loss": 0.08173323387257614,
+            "direct_lambda2": 0.09993716054396323,
+            "direct_residual": 2.3473869047991757e-09,
+            "seconds": 23.95347400009632
+          },
+          "left_lamina_rank_range": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_nominal": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_100x": [
+            1,
+            1
+          ],
+          "candidates_nominal": [
+            "LA_L"
+          ],
+          "candidates_100x": [
+            "LA_L"
+          ],
+          "best_lower_region": "LA_L",
+          "best_lower": {
+            "graph": "princeton_common",
+            "region": "LA_L",
+            "level": 50000,
+            "budget": 49970.71521483816,
+            "uniform_loss": 0.0006498343539740002,
+            "support_weight": 611080,
+            "attenuation": 0.08177442432224612,
+            "fiedler_energy": 0.1087736280857928,
+            "rayleigh": 0.09993748235239781,
+            "residual_norm": 0.013698645310101,
+            "lower": 0.08173027695455959,
+            "upper": 0.08177442432224612,
+            "gap": 0.01825239883964161,
+            "lower_1x": 0.08173026742280398,
+            "upper_1x": 0.08177442432224612,
+            "lower_100x": 0.08172932726889381,
+            "upper_100x": 0.08177442432224612,
+            "gap_100x": 0.018252322970895365,
+            "decision_lower": 0.0817301273049823,
+            "decision_upper": 0.0817363404337349,
+            "direct_loss": 0.08173323387257614,
+            "direct_lambda2": 0.09993716054396323,
+            "direct_residual": 2.3473869047991757e-09,
+            "seconds": 23.95347400009632
+          },
+          "remaining_maximizer_candidates": [
+            "LA_L"
+          ]
+        }
+      ],
+      "fixed_bridge": []
+    },
+    "buhmann_common": {
+      "n": 138113,
+      "m": 13084026,
+      "total_weight": 54484496,
+      "reference_spectrum": {
+        "values": [
+          0.035322137719451245,
+          0.044698336353783966,
+          0.050598268059588336
+        ],
+        "eigenvalue_ordering": "Three smallest nonzero modes in two independent LOBPCG starts",
+        "runs": [
+          {
+            "seed": 8151,
+            "values": [
+              0.035322137719451245,
+              0.044698336353783966,
+              0.050598268059588336
+            ],
+            "residuals": [
+              1.9380184633361626e-09,
+              2.0493227568537135e-09,
+              2.168083554979704e-09
+            ]
+          },
+          {
+            "seed": 19733,
+            "values": [
+              0.035322137719452334,
+              0.044698336353783966,
+              0.050598268059587954
+            ],
+            "residuals": [
+              3.4085442085159146e-09,
+              1.7109458943845263e-09,
+              2.582767915600781e-09
+            ]
+          }
+        ],
+        "windows": {
+          "1": [
+            [
+              0.03532213430890704,
+              0.04469833430246121,
+              0.05059826547482004
+            ],
+            [
+              0.03532214112999654,
+              0.04469833840510672,
+              0.05059827064435625
+            ]
+          ],
+          "100": [
+            [
+              0.03532179686303039,
+              0.04469813141950828,
+              0.05059800978079639
+            ],
+            [
+              0.03532247857587319,
+              0.044698541288059654,
+              0.0505985263383799
+            ]
+          ]
+        }
+      },
+      "budgets": {
+        "10000": 7081.179451951801,
+        "25000": 17702.948629879502,
+        "50000": 35405.897259759004
+      },
+      "screening": [
+        {
+          "level": 10000,
+          "n_regions": 34,
+          "excluded_by_attenuation": 33,
+          "excluded_by_temple": 33,
+          "excluded_by_temple_100x": 33,
+          "n_direct": 1,
+          "max_baseline_uncertainty_shift": 9.650256119764222e-06,
+          "largest_other_upper": 2.953291145368908e-05,
+          "largest_other_upper_100x": 3.9183167573453304e-05,
+          "left_lamina": {
+            "graph": "buhmann_common",
+            "region": "LA_L",
+            "level": 10000,
+            "budget": 7081.179451951801,
+            "uniform_loss": 0.00012996687079480006,
+            "support_weight": 160744,
+            "attenuation": 0.04405252732264844,
+            "fiedler_energy": 0.03530653261256052,
+            "rayleigh": 0.03376679572686738,
+            "residual_norm": 0.004708451558641754,
+            "lower": 0.0440330651824441,
+            "upper": 0.04405252732264844,
+            "gap": 0.008962465943414585,
+            "lower_1x": 0.04403297282201479,
+            "upper_1x": 0.04405252732264844,
+            "lower_100x": 0.04402384001564086,
+            "upper_100x": 0.04405252732264844,
+            "gap_100x": 0.008962270035011682,
+            "decision_lower": 0.04402384001564086,
+            "decision_upper": 0.04405193498514315,
+            "direct_loss": 0.044033851968131144,
+            "direct_lambda2": 0.03376676793591499,
+            "direct_residual": 3.1288778028293744e-09,
+            "seconds": 20.896421799901873
+          },
+          "left_lamina_rank_range": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_nominal": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_100x": [
+            1,
+            1
+          ],
+          "candidates_nominal": [
+            "LA_L"
+          ],
+          "candidates_100x": [
+            "LA_L"
+          ],
+          "best_lower_region": "LA_L",
+          "best_lower": {
+            "graph": "buhmann_common",
+            "region": "LA_L",
+            "level": 10000,
+            "budget": 7081.179451951801,
+            "uniform_loss": 0.00012996687079480006,
+            "support_weight": 160744,
+            "attenuation": 0.04405252732264844,
+            "fiedler_energy": 0.03530653261256052,
+            "rayleigh": 0.03376679572686738,
+            "residual_norm": 0.004708451558641754,
+            "lower": 0.0440330651824441,
+            "upper": 0.04405252732264844,
+            "gap": 0.008962465943414585,
+            "lower_1x": 0.04403297282201479,
+            "upper_1x": 0.04405252732264844,
+            "lower_100x": 0.04402384001564086,
+            "upper_100x": 0.04405252732264844,
+            "gap_100x": 0.008962270035011682,
+            "decision_lower": 0.04402384001564086,
+            "decision_upper": 0.04405193498514315,
+            "direct_loss": 0.044033851968131144,
+            "direct_lambda2": 0.03376676793591499,
+            "direct_residual": 3.1288778028293744e-09,
+            "seconds": 20.896421799901873
+          },
+          "remaining_maximizer_candidates": [
+            "LA_L"
+          ]
+        },
+        {
+          "level": 25000,
+          "n_regions": 34,
+          "excluded_by_attenuation": 33,
+          "excluded_by_temple": 33,
+          "excluded_by_temple_100x": 33,
+          "n_direct": 1,
+          "max_baseline_uncertainty_shift": 9.652166509499516e-06,
+          "largest_other_upper": 0.00018427560562672696,
+          "largest_other_upper_100x": 0.00019392777213622647,
+          "left_lamina": {
+            "graph": "buhmann_common",
+            "region": "LA_L",
+            "level": 25000,
+            "budget": 17702.948629879502,
+            "uniform_loss": 0.0003249171769870002,
+            "support_weight": 160744,
+            "attenuation": 0.1101313183066211,
+            "fiedler_energy": 0.03530653261256052,
+            "rayleigh": 0.03143378273799318,
+            "residual_norm": 0.011771128864338587,
+            "lower": 0.11008266295606506,
+            "upper": 0.1101313183066211,
+            "gap": 0.00834186690703579,
+            "lower_1x": 0.11008257697308366,
+            "upper_1x": 0.1101313183066211,
+            "lower_100x": 0.11007407516990197,
+            "upper_100x": 0.1101313183066211,
+            "gap_100x": 0.008341684540442054,
+            "decision_lower": 0.11007407516990197,
+            "decision_upper": 0.11010531153559056,
+            "direct_loss": 0.1100876079749229,
+            "direct_lambda2": 0.03143360806935606,
+            "direct_residual": 3.2199928861449967e-09,
+            "seconds": 23.062467799987644
+          },
+          "left_lamina_rank_range": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_nominal": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_100x": [
+            1,
+            1
+          ],
+          "candidates_nominal": [
+            "LA_L"
+          ],
+          "candidates_100x": [
+            "LA_L"
+          ],
+          "best_lower_region": "LA_L",
+          "best_lower": {
+            "graph": "buhmann_common",
+            "region": "LA_L",
+            "level": 25000,
+            "budget": 17702.948629879502,
+            "uniform_loss": 0.0003249171769870002,
+            "support_weight": 160744,
+            "attenuation": 0.1101313183066211,
+            "fiedler_energy": 0.03530653261256052,
+            "rayleigh": 0.03143378273799318,
+            "residual_norm": 0.011771128864338587,
+            "lower": 0.11008266295606506,
+            "upper": 0.1101313183066211,
+            "gap": 0.00834186690703579,
+            "lower_1x": 0.11008257697308366,
+            "upper_1x": 0.1101313183066211,
+            "lower_100x": 0.11007407516990197,
+            "upper_100x": 0.1101313183066211,
+            "gap_100x": 0.008341684540442054,
+            "decision_lower": 0.11007407516990197,
+            "decision_upper": 0.11010531153559056,
+            "direct_loss": 0.1100876079749229,
+            "direct_lambda2": 0.03143360806935606,
+            "direct_residual": 3.2199928861449967e-09,
+            "seconds": 23.062467799987644
+          },
+          "remaining_maximizer_candidates": [
+            "LA_L"
+          ]
+        },
+        {
+          "level": 50000,
+          "n_regions": 34,
+          "excluded_by_attenuation": 33,
+          "excluded_by_temple": 33,
+          "excluded_by_temple_100x": 33,
+          "n_direct": 2,
+          "max_baseline_uncertainty_shift": 9.659222947377977e-06,
+          "largest_other_upper": 0.0007432830432048121,
+          "largest_other_upper_100x": 0.0007529422661521901,
+          "left_lamina": {
+            "graph": "buhmann_common",
+            "region": "LA_L",
+            "level": 50000,
+            "budget": 35405.897259759004,
+            "uniform_loss": 0.0006498343539740004,
+            "support_weight": 160744,
+            "attenuation": 0.2202626366132422,
+            "fiedler_energy": 0.03530653261256052,
+            "rayleigh": 0.02754542775653618,
+            "residual_norm": 0.023542257707166954,
+            "lower": 0.22016532591210003,
+            "upper": 0.2202626366132422,
+            "gap": 0.0073075351797377945,
+            "lower_1x": 0.22016525055819847,
+            "upper_1x": 0.2202626366132422,
+            "lower_100x": 0.22015780042700372,
+            "upper_100x": 0.2202626366132422,
+            "gap_100x": 0.007307375382825998,
+            "decision_lower": 0.22017022203357994,
+            "decision_upper": 0.2202003641747584,
+            "direct_loss": 0.22018529324959202,
+            "direct_lambda2": 0.027544722467491397,
+            "direct_residual": 2.6653558058548897e-09,
+            "seconds": 26.345612399978563
+          },
+          "left_lamina_rank_range": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_nominal": [
+            1,
+            1
+          ],
+          "left_lamina_rank_range_100x": [
+            1,
+            1
+          ],
+          "candidates_nominal": [
+            "LA_L"
+          ],
+          "candidates_100x": [
+            "LA_L"
+          ],
+          "best_lower_region": "LA_L",
+          "best_lower": {
+            "graph": "buhmann_common",
+            "region": "LA_L",
+            "level": 50000,
+            "budget": 35405.897259759004,
+            "uniform_loss": 0.0006498343539740004,
+            "support_weight": 160744,
+            "attenuation": 0.2202626366132422,
+            "fiedler_energy": 0.03530653261256052,
+            "rayleigh": 0.02754542775653618,
+            "residual_norm": 0.023542257707166954,
+            "lower": 0.22016532591210003,
+            "upper": 0.2202626366132422,
+            "gap": 0.0073075351797377945,
+            "lower_1x": 0.22016525055819847,
+            "upper_1x": 0.2202626366132422,
+            "lower_100x": 0.22015780042700372,
+            "upper_100x": 0.2202626366132422,
+            "gap_100x": 0.007307375382825998,
+            "decision_lower": 0.22017022203357994,
+            "decision_upper": 0.2202003641747584,
+            "direct_loss": 0.22018529324959202,
+            "direct_lambda2": 0.027544722467491397,
+            "direct_residual": 2.6653558058548897e-09,
+            "seconds": 26.345612399978563
+          },
+          "remaining_maximizer_candidates": [
+            "LA_L"
+          ]
+        }
+      ],
+      "fixed_bridge": []
+    }
+  },
+  "seconds": 1194.42742299987,
+  "matched_local_attenuation": {
+    "princeton_common": {
+      "attenuation": 0.08,
+      "support_weight": 611080,
+      "budget": 48886.4,
+      "lower_100x": 0.07995585906686131,
+      "upper": 0.08,
+      "fiedler_energy_fraction_in_region": 0.9994601323333434
+    },
+    "buhmann_common": {
+      "attenuation": 0.08,
+      "support_weight": 160744,
+      "budget": 12859.52,
+      "lower_100x": 0.07995577805785381,
+      "upper": 0.08,
+      "fiedler_energy_fraction_in_region": 0.9995582060458891
+    }
+  }
+}
